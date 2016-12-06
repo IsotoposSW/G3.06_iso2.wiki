@@ -8,7 +8,7 @@
 
 * Especificación de Requisitos
 
-* [Casos de Uso](https://drive.google.com/drive/u/0/folders/0B5ilPjJKZvByaGRqQmxGcTNSWm8)
+* [Diagramas](https://drive.google.com/drive/u/0/folders/0B5ilPjJKZvByaGRqQmxGcTNSWm8)
 
 
 
