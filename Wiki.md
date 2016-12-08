@@ -17,11 +17,11 @@ Wiki perteneciente al grupo G3.06 de Ingeniería del Software II de la Escuela S
 
 * [Agenda](https://drive.google.com/drive/folders/0Bw0cLxHdlITZRm1jWV82RkJsdWM) - En ésta sección se podrá ver la planificación del proyecto que nos ocupa, usando el Proceso Unificado de Desarrollo como marco de desarrollo de la aplicación. 
 
-* [Especificación de Requisitos](https://drive.google.com/drive/folders/0Bw0cLxHdlITZVnhmcktUSmVRMmM) - Se podrán consultar los requisitos correspondientes en cada una de las 4 iteraciones en las que se ha dividido el proyecto.
-
 * [Calidad](https://drive.google.com/drive/folders/0Bw0cLxHdlITZMWpCQzlsRXd6dVU) - Distintos documentos para definir la calidad de procesos y producto software, así como la evaluación de la madurez de la empresa.
 
 * [Gestión de la Configuración](https://drive.google.com/drive/folders/0B5ilPjJKZvByc2l2V2Y5dTkwcUU) - Documento con el plan de gestión de la configuración, cuya finalidad es asegurar la calidad de todo el producto obtenido durante las etapas del desarrollo
+
+* [Especificación de Requisitos](https://drive.google.com/drive/folders/0Bw0cLxHdlITZVnhmcktUSmVRMmM) - Se podrán consultar los requisitos correspondientes en cada una de las 4 iteraciones en las que se ha dividido el proyecto.
 
 * [Diagramas](https://drive.google.com/drive/u/0/folders/0B5ilPjJKZvByaGRqQmxGcTNSWm8)
 
