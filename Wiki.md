@@ -15,7 +15,7 @@ Wiki perteneciente al grupo G3.06 de Ingeniería del Software II de la Escuela S
 
 * [Actas](https://drive.google.com/drive/u/0/folders/0B-Ybb3SgBAC8QjZQT0dHVUdSSVE) - Informes de cada una de las reuniones organizadas por el equipo para el desarrollo del proyecto, que incluyen información sobre la toma de decisiones de los integrantes del equipo.
 
-* [Agenda](https://drive.google.com/drive/folders/0Bw0cLxHdlITZRm1jWV82RkJsdWM) - En ésta sección se podrá ver la planificación del proyecto que nos ocupa, usando el Proceso Unificado de Desarrollo como marco de desarrollo de la aplicación. 
+* [Agenda](https://drive.google.com/drive/folders/0Bw0cLxHdlITZRm1jWV82RkJsdWM) - En ésta sección se podrá ver la planificación del proyecto que nos ocupa, usando el Proceso Unificado de Desarrollo como marco de desarrollo del proyecto. 
 
 * [Calidad](https://drive.google.com/drive/folders/0Bw0cLxHdlITZMWpCQzlsRXd6dVU) - Distintos documentos para definir la calidad de procesos y producto software, así como la evaluación de la madurez de la empresa.
 
