@@ -1,4 +1,4 @@
-![](http://i.imgur.com/QtLxLFo.png)
+![](http://i.imgur.com/anz695e.gif)
 
 **Documentación del proyecto.**
 
