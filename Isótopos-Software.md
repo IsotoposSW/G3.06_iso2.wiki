@@ -2,14 +2,14 @@
 
 Wiki perteneciente al grupo G3.06 de Ingeniería del Software II
 
-Componentes:
+**Componentes:**
 
 * Juan Manuel Caballero Gil
 * Antonio García de la Barrera Amo
 * Guillermo Bautista Ruiz
 
 
-**Documentación del proyecto.**
+**Documentación del proyecto:**
 
 * [Actas](https://drive.google.com/drive/u/0/folders/0B-Ybb3SgBAC8QjZQT0dHVUdSSVE)
 
