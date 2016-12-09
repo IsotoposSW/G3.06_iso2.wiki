@@ -21,6 +21,8 @@ Wiki perteneciente al grupo G3.06 de Ingeniería del Software II de la Escuela S
 
 * [Gestión de la Configuración](https://drive.google.com/drive/folders/0B5ilPjJKZvByc2l2V2Y5dTkwcUU) - Documento con el plan de gestión de la configuración, cuya finalidad es asegurar la calidad de todo el producto obtenido durante las etapas del desarrollo
 
+* [Manual de Usuario](https://docs.google.com/document/d/1KJogwanaQAC5RlirZD-XXZuBvSGrZAMj_PZMyawQ33s/edit) - Instrucciones para una correcta utilización del software, con detalles de cada acción que se puede llevar a cabo con él.
+
 * [Especificación de Requisitos](https://drive.google.com/drive/folders/0Bw0cLxHdlITZVnhmcktUSmVRMmM) - Se podrán consultar los requisitos correspondientes en cada una de las 4 iteraciones en las que se ha dividido el proyecto.
 
 * [Diagramas](https://drive.google.com/drive/u/0/folders/0B5ilPjJKZvByaGRqQmxGcTNSWm8)
