@@ -42,26 +42,26 @@ A continuación se desglosa la documentación relativa a las distintas iteracion
  	* [Planificación Inicial](https://docs.google.com/document/d/1-g_5BE6CJyLwFPWjSK3kUqL1NTI9gjdFeb2X6R6qDiU)
   	* [Planificación Final](https://docs.google.com/document/d/14hFXmrsG8ahWiJMHn-PgRkTAhcOr2_yZpYsAcK0pxDE)
   	* [Especificación de Requisitos del Sistema 0](https://docs.google.com/document/d/1reU74Ws3CK79WZtIO_Y3pcKfVR6_JhXFz5DUCNhgk0Y)
-  	* Modelo de Casos de Uso 0
-  	* Modelo de clases de diseño 0
+  	* [Modelo de Casos de Uso 0](https://drive.google.com/file/d/0B48J6Nw8RSGhVUdFYzRaNGcwUWc/view?usp=sharing)
+  	* [Diagrama de Clases de Diseño 0](https://drive.google.com/file/d/0B48J6Nw8RSGhMEM5bDRXWUJoR28/view?usp=sharing)
 
 
 * Iteración 1:
  	* [Especificación de Requisitos del Sistema 1](https://docs.google.com/document/d/1DkHD9S_azqBbub8NtH8YdIG1LPnX2NjzRU0u_A9rv1c)
- 	* Modelo de Casos de Uso 1
- 	* Modelo de clases de diseño 1
+ 	* [Modelo de Casos de Uso 1](https://drive.google.com/file/d/0B5ilPjJKZvByelJBbW4zVXR1ZWM/view?usp=sharing)
+ 	* [Diagrama de Clases de Diseño 1](https://drive.google.com/file/d/0B5ilPjJKZvByeGlpNktuWnRqNG8/view?usp=sharing)
 
 
 * Iteración 2:
  	* [Especificación de Requisitos del Sistema 2](https://docs.google.com/document/d/11vSZ1oaAT3cFYgD_MmkISym9x1b5RVtAnf2vUVuMgHA)
- 	* Modelo de Casos de Uso 2
- 	* Modelo de clases de diseño 2
+ 	* [Modelo de Casos de Uso 2](https://drive.google.com/file/d/0B48J6Nw8RSGhX09ib2phQmFsUlk/view?usp=sharing)
+ 	* [Diagrama de Clases de Diseño 2](https://drive.google.com/file/d/0B48J6Nw8RSGhRGhVNDRSbHM3XzQ/view?usp=sharing)
 
 
 * Iteración 3:
 	* [Especeificación de Requisitos del Sistema 3](https://docs.google.com/document/d/1okGZ1NPgDC35hhWwwSlYu9OmOJzrzRdQQaIlreAjldA)
- 	* Modelo de Casos de Uso 3
- 	* Modelo de clases de diseño 3
+ 	* [Modelo de Casos de Uso 3](https://drive.google.com/file/d/0B48J6Nw8RSGhNEpnUlpFNWEtdDA/view?usp=sharing)
+ 	* [Diagrama de Clases de Diseño 3](https://drive.google.com/file/d/0B5ilPjJKZvBySTg0cThINTAzaTQ/view?usp=sharing)
  	* [Bocetos de la Interfaz](https://drive.google.com/drive/folders/0B5ilPjJKZvByQlRSTzExd1Z6NFE)
 
 
