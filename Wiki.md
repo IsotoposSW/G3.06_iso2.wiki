@@ -3,7 +3,7 @@
 </p>
 
 ***
-Wiki perteneciente al grupo G3.06 de Ingeniería del Software II de la Escuela Superior de Informática de Ciudad Real
+Wiki perteneciente al grupo **G3.06** de **Ingeniería del Software II** de la Escuela Superior de Informática de Ciudad Real
 <p align="center">
   <img src="http://i.imgur.com/QS7RxqV.png?raw=true" alt=""/>
 </p>
