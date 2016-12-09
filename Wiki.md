@@ -5,9 +5,9 @@ Wiki perteneciente al grupo G3.06 de Ingeniería del Software II de la Escuela S
 
 **Componentes del equipo:**
 
+* Guillermo Bautista Ruiz
 * Juan Manuel Caballero Gil
 * Antonio García de la Barrera Amo
-* Guillermo Bautista Ruiz
 
 ***
 
