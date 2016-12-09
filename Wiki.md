@@ -34,5 +34,35 @@ Wiki perteneciente al grupo **G3.06** de **Ingeniería del Software II** de la E
 
 * [Diagramas](https://drive.google.com/drive/u/0/folders/0B5ilPjJKZvByaGRqQmxGcTNSWm8)
 
+***
+
+A continuación se desglosa la documentación relativa a las distintas iteraciones de las que consta el proyecto:
+
+* Iteración 0:
+ 	* [Planificación Inicial](https://docs.google.com/document/d/1-g_5BE6CJyLwFPWjSK3kUqL1NTI9gjdFeb2X6R6qDiU)
+  	* [Planificación Final](https://docs.google.com/document/d/14hFXmrsG8ahWiJMHn-PgRkTAhcOr2_yZpYsAcK0pxDE)
+  	* [Especificación de Requisitos del Sistema 0](https://docs.google.com/document/d/1reU74Ws3CK79WZtIO_Y3pcKfVR6_JhXFz5DUCNhgk0Y)
+  	* Modelo de Casos de Uso 0
+  	* Modelo de clases de diseño 0
+
+
+* Iteración 1:
+ 	* [Especificación de Requisitos del Sistema 1](https://docs.google.com/document/d/1DkHD9S_azqBbub8NtH8YdIG1LPnX2NjzRU0u_A9rv1c)
+ 	* Modelo de Casos de Uso 1
+ 	* Modelo de clases de diseño 1
+
+
+* Iteración 2:
+ 	* [Especificación de Requisitos del Sistema 2](https://docs.google.com/document/d/11vSZ1oaAT3cFYgD_MmkISym9x1b5RVtAnf2vUVuMgHA)
+ 	* Modelo de Casos de Uso 2
+ 	* Modelo de clases de diseño 2
+
+
+* Iteración 3:
+	* [Especeificación de Requisitos del Sistema 3](https://docs.google.com/document/d/1okGZ1NPgDC35hhWwwSlYu9OmOJzrzRdQQaIlreAjldA)
+ 	* Modelo de Casos de Uso 3
+ 	* Modelo de clases de diseño 3
+ 	* [Bocetos de la Interfaz](https://drive.google.com/drive/folders/0B5ilPjJKZvByQlRSTzExd1Z6NFE)
+
 
 
