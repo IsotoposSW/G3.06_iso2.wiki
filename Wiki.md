@@ -17,7 +17,7 @@ Wiki perteneciente al grupo G3.06 de Ingeniería del Software II de la Escuela S
 
 * [Agenda](https://drive.google.com/drive/folders/0Bw0cLxHdlITZRm1jWV82RkJsdWM) - En ésta sección se podrá ver la planificación del proyecto que nos ocupa, usando el Proceso Unificado de Desarrollo como marco de desarrollo del proyecto. 
 
-* [Calidad](https://drive.google.com/drive/folders/0Bw0cLxHdlITZMWpCQzlsRXd6dVU) - Distintos documentos para definir la calidad de procesos y producto software, así como la evaluación de la madurez de la empresa.
+* [Calidad](https://drive.google.com/drive/folders/0Bw0cLxHdlITZMWpCQzlsRXd6dVU) - Distintos documentos para definir la calidad de procesos y producto software. También se incluye las evaluaciones de madurez de la empresa, una realizada al inicio del proyecto y otra al final, para poder cuantificar las mejoras realizadas en la organización.
 
 * [Gestión de la Configuración](https://drive.google.com/drive/folders/0B5ilPjJKZvByc2l2V2Y5dTkwcUU) - Documento con el plan de gestión de la configuración, cuya finalidad es asegurar la calidad de todo el producto obtenido durante las etapas del desarrollo
 
