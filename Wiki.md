@@ -32,6 +32,8 @@ Wiki perteneciente al grupo **G3.06** de **Ingeniería del Software II** de la E
 
 * [Especificación de Requisitos](https://drive.google.com/drive/folders/0Bw0cLxHdlITZVnhmcktUSmVRMmM) - Se podrán consultar los requisitos correspondientes en cada una de las 4 iteraciones en las que se ha dividido el proyecto.
 
+* [Trazabilidad del Sistema](https://docs.google.com/document/d/1huYxsRpJb5A6rqupVqcOFGfZaygDKAy6mdXJupqwRIo) - Documento en el cual se permite seguir el proceso de evolución de un producto en cada una de sus etapas.
+
 * [Diagramas](https://drive.google.com/drive/u/0/folders/0B5ilPjJKZvByaGRqQmxGcTNSWm8)
 
 ***
