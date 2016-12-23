@@ -37,6 +37,11 @@ Wiki perteneciente al grupo **G3.06** de **Ingeniería del Software II** de la E
 * [Diagramas](https://drive.google.com/drive/u/0/folders/0B5ilPjJKZvByaGRqQmxGcTNSWm8)
 
 ***
+* [Mantenimiento y Pruebas](https://drive.google.com/drive/u/0/folders/0B5ilPjJKZvByaGRqQmxGcTNSWm8) - Documentación relativa a las fases de pruebas y mantenimiento del software.
+ 	* [Plan de Pruebas](https://docs.google.com/document/d/1xWMdKfRSDexZX3HC-aAyIRWzeHSznjxoBt7OsdOM8a4) - En este documento se recogen los casos de pruebas que verifican que el sistema satisface los requisitos especificados por el usuario.
+ 	* [Plan de Mantenimiento](https://docs.google.com/document/d/1Dmzl59zqSlq7dtYheEGjvSskQLdre91qZQRIxjO9ddY) - Documento que describe las actividades, los procedimientos, los recursos y la duración necesaria para ejecutar mantenimiento.
+
+
 
 A continuación se desglosa la documentación relativa a las distintas iteraciones de las que consta el proyecto:
 
